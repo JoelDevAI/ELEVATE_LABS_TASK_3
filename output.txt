@@ -1,0 +1,37 @@
+   area  bedrooms  bathrooms  ...  prefarea furnishingstatus     price
+0  7420         4          2  ...       yes        furnished  13300000
+1  8960         4          4  ...        no        furnished  12250000
+2  9960         3          2  ...       yes   semi-furnished  12250000
+3  7500         4          2  ...       yes        furnished  12215000
+4  7420         4          1  ...        no        furnished  11410000
+
+[5 rows x 13 columns]
+Shape: (545, 13)
+Missing values: 0
+
+--- Simple regression (area only) ---
+MAE: 1,474,748
+MSE: 3,675,286,604,768
+R2 : 0.273
+Slope: 425.73  Intercept: 2,512,254
+
+--- Multiple regression (all features) ---
+MAE: 970,043
+MSE: 1,754,318,687,331
+R2 : 0.653
+
+Coefficients:
+bathrooms                          1094445.0
+airconditioning                     791427.0
+hotwaterheating                     684650.0
+prefarea                            629891.0
+stories                             407477.0
+basement                            390251.0
+mainroad                            367920.0
+guestroom                           231610.0
+parking                             224842.0
+bedrooms                             76779.0
+area                                   236.0
+furnishingstatus_semi-furnished    -126882.0
+furnishingstatus_unfurnished       -413645.0
+dtype: float64
